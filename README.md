@@ -9,6 +9,7 @@ A full stack job application tracker built with FastAPI and React.
 ## Live Demo
 - Frontend: https://applora-puce.vercel.app
 - Backend API: https://applora-production.up.railway.app/docs
+- Deployment Notice: The backend API and database are currently offline due to Railway outages. The frontend remains accessible, but features requiring backend connectivity, including authentication and application management, are temporarily unavailable. The application was previously deployed and fully operational. The complete source code remains available in this repository.
 
 ## Setup
 
@@ -20,3 +21,4 @@ A full stack job application tracker built with FastAPI and React.
 
 ## Status
 Under active development.
+
